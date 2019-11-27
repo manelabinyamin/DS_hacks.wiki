@@ -62,7 +62,7 @@ This function removes rows and columns with too many nans, and then fill the rem
 * *df* (pd.DataFrame) – The DataFrame to analyze
 * *row_nan_threshold* (float or dict) - The ratio threshold for nans in each row. Rows with more nans will be removed. **Default = 0.3**.
 * *col_nan_threshold* (float or dict) - The ratio threshold for nans in each columns. Columns with more nans will be removed. **Default = 0.3**.
-* *feature_type* (dict or None) - A dictionary that specifies the tyoe of each feature (str/categorical/numeric). Every feature which was not sepecified will be heuristically classified. **Default = None**
+* *feature_type* (dict or None) - A dictionary that specifies the tyoe of each feature (str/categorical/numeric). Every feature which was not sepecified in `feature_type` will be heuristically classified. **Default = None**
 * *categorical_group_size* (int) - The average number of repetition of each value from which the feature will be classified as categorical. **Default = 10**.
 * *print_feature_type* (bool) - whether or not to print the feature_type dict. **Default = True**.
 * *method* (str) - What method to use for nan filling (median/best_predictor/minimum_impact). **Default = 'median'**.
