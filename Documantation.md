@@ -20,7 +20,7 @@
 **Description:** This function downloads the datasets straight to your colab notebook using kaggle's API.
 
 **Arguments:**
-* *Comp_api* – The API of the data. To get it, just copy the API from the competition website.
+* *Comp_api* (str) – The API of the data. To get it, just copy the API from the competition website.
 
 **How to use:**
 Before using this function you first need to have an API token. The API token can be downloaded from your Kaggle account. Save the file as `Kaggle.json` to your computer. The function may raise an error in the first run after resetting the runtime. If it happens, try to run it again.
@@ -39,7 +39,7 @@ The function will download the data to the notebook's memory. To read it use pan
 This function plots the nans' patterns in the data.
 
 **Arguments:**
-* *df* – The DataFrame to analyze
+* *df* (pd.DataFrame) – The DataFrame to analyze
 
 **How to use:**
 
