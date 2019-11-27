@@ -61,7 +61,7 @@ This function removes rows and columns with too many nans, and then fill the rem
 **Arguments:**
 * *df* (pd.DataFrame) – The DataFrame to analyze
 * *row_nan_threshold* (float or dict) - The ratio threshold for nans in each row. Rows with more nans will be removed. **Default = 0.3**.
-* *col_nan_threshold* (float or dict) - The ratio threshold for nans in each columns. Columns with more nans will be removed. **Default = 0.3**.
+* *col_nan_threshold* (float or dict) - The ratio threshold for nans in each columns. Columns with more nans will be removed. If dict was passed, the threshold for each column will be according to the specified value (1 for not specified features). **Default = 0.3**.
 * *feature_type* (dict or None) - A dictionary that specifies the tyoe of each feature (str/categorical/numeric). Every feature which was not sepecified in `feature_type` will be heuristically classified. **Default = None**
 * *categorical_group_size* (int) - The average number of repetition of each value from which the feature will be classified as categorical. **Default = 10**.
 * *print_feature_type* (bool) - whether or not to print the feature_type dict. **Default = True**.
@@ -71,11 +71,14 @@ This function removes rows and columns with too many nans, and then fill the rem
 * *inplace* (bool) - Whether or not to apply the changes on the given DataFrame. **Default = True**.
 
 **How to use:**
+* method `median` fills the feature with the median value (for numeric features) or most common value for categorical features.
+* method `best_predictor` finds the feature (predictor) which best predicts the filled feature and then apply the `median` method after grouping the filled feature by the predictor.
+* method `minimum_impact` minimizes the impact over the feature distribution.
 
-The output of this function will be readable for up to 50 features.
+The `nan_cleaning` function can't fill features of type 'str'.
 
 **Output:**
-
+If `col_nan_threshold` is dict, 
 * bar-chart of the number of nans over features
 * plot of nans over row. It also plots the number of not-nans over the rows.
 * nans' correlation matrix
