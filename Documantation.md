@@ -60,15 +60,15 @@ This function removes rows and columns with too many nans, and then fill the rem
 
 **Arguments:**
 * *df* (pd.DataFrame) – The DataFrame to analyze
-* *row_nan_threshold* (float or dict) - The ratio threshold for nans in each row. Rows with more nans will be removed. **default = 0.3**.
-* *col_nan_threshold* (float or dict) - The ratio threshold for nans in each columns. Columns with more nans will be removed. **default = 0.3**.
-* *feature_type* (dict or None) - A dictionary that specifies the tyoe of each feature (str/categorical/numeric). Every feature which was not sepecified will be heuristically classified. **default = None**
-* *categorical_group_size* (int) - The average number of repetition of each value from which the feature will be classified as categorical. **default = 10**.
-* *print_feature_type* (bool) - whether or not to print the feature_type dict. **default = True**.
-* *method*='median'
-* *alternative_method*='minimum_impact'
-* *num_of_bins*=5
-* *inplace*=True
+* *row_nan_threshold* (float or dict) - The ratio threshold for nans in each row. Rows with more nans will be removed. **Default = 0.3**.
+* *col_nan_threshold* (float or dict) - The ratio threshold for nans in each columns. Columns with more nans will be removed. **Default = 0.3**.
+* *feature_type* (dict or None) - A dictionary that specifies the tyoe of each feature (str/categorical/numeric). Every feature which was not sepecified will be heuristically classified. **Default = None**
+* *categorical_group_size* (int) - The average number of repetition of each value from which the feature will be classified as categorical. **Default = 10**.
+* *print_feature_type* (bool) - whether or not to print the feature_type dict. **Default = True**.
+* *method* (str) - What method to use for nan filling (median/best_predictor/minimum_impact). **Default = 'median'**.
+* *alternative_method* (str) - What method to use if can't find valid predictor (median/minimum_impact). Only relevant when method='best_predictor'. **Default = 'minimum_impact'**.
+* *num_of_bins* (int) - How many bins to use when method is 'minimum_impact'. **Default = 5**. 
+* *inplace* (bool) - Whether or not to apply the changes on the given DataFrame. **Default = True**.
 
 **How to use:**
 
