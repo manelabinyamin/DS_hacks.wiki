@@ -56,11 +56,11 @@ The output of this function will be readable for up to 50 features.
 
 **Description:** 
 
-This function removes rows and columns with too many nans, and then fill the remaining nan according to the desired method.
+This function removes rows and columns with too many nans, and then fills the remaining nans according to the desired method.
 
 **Arguments:**
-* *df* (pd.DataFrame) – The DataFrame to analyze
-* *row_nan_threshold* (float or dict) - The ratio threshold for nans in each row. Rows with more nans will be removed. **Default = 0.3**.
+* *df* (pd.DataFrame) – The DataFrame to clean
+* *row_nan_threshold* (float) - The ratio threshold for nans in each row. Rows with more nans will be removed. **Default = 0.3**.
 * *col_nan_threshold* (float or dict) - The ratio threshold for nans in each columns. Columns with more nans will be removed. If dict was passed, the threshold for each column will be according to the specified value (1 for not specified features). **Default = 0.3**.
 * *feature_type* (dict or None) - A dictionary that specifies the tyoe of each feature (str/categorical/numeric). Every feature which was not sepecified in `feature_type` will be heuristically classified. **Default = None**
 * *categorical_group_size* (int) - The average number of repetition of each value from which the feature will be classified as categorical. **Default = 10**.
