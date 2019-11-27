@@ -15,15 +15,14 @@
 ***
 
 ## Data loading
-***load_from_kaggle(comp_api)***
-
+### load_from_kaggle()
 **Description:** This function downloads the datasets straight to your colab notebook using kaggle's API.
 
 **Arguments:**
-* *Comp_api* (str) – The API of the data. To get it, just copy the API from the competition website.
+* *Comp_api* (str) – The API of the data. To get it, copy the API from the competition website.
 
 **How to use:**
-Before using this function you first need to have an API token. The API token can be downloaded from your Kaggle account. Save the file as `Kaggle.json` to your computer. The function may raise an error in the first run after resetting the runtime. If it happens, try to run it again.
+Before using this function, you first need to have an API token. The API token can be downloaded from your Kaggle account. Save the file as `Kaggle.json` to your computer. The function may raise an error in the first run after resetting the runtime. If it happens, try to run it again.
 
 **Output:**
 
@@ -32,7 +31,7 @@ The function will download the data to the notebook's memory. To read it use pan
 ***
 ## Data cleaning
 
-***nan_analysis(df)***
+### nan_analysis()
 
 **Description:** 
 
@@ -50,6 +49,39 @@ The output of this function will be readable for up to 50 features.
 * bar-chart of the number of nans over features
 * plot of nans over row. It also plots the number of not-nans over the rows.
 * nans' correlation matrix
+
+<img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/nan%20analysis/nan%20bar.PNG" alt="nans over features" width="300"/> <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/nan%20analysis/nans%20in%20rows.PNG" alt="nans over rows" width="300"/> <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/nan%20analysis/nan%20correlation.PNG" alt="nans correlation" width="300"/>
+
+### nan_cleaning()
+
+**Description:** 
+
+This function removes rows and columns with too many nans, and then fill the remaining nan according to the desired method.
+
+**Arguments:**
+* *df* (pd.DataFrame) – The DataFrame to analyze
+* *row_nan_threshold* (float or dict) - The ratio threshold for nans in each row. Rows with more nans will be removed. **default = 0.3**.
+* *col_nan_threshold* (float or dict) - The ratio threshold for nans in each columns. Columns with more nans will be removed. **default = 0.3**.
+* *feature_type* (dict or None) - A dictionary that specifies the tyoe of each feature (str/categorical/numeric). Every feature which was not sepecified will be heuristically classified. **default = None**
+* *categorical_group_size* (int) - The average number of repetition of each value from which the feature will be classified as categorical. **default = 10**.
+* *print_feature_type* (bool) - whether or not to print the feature_type dict. **default = True**.
+* *method*='median'
+* *alternative_method*='minimum_impact'
+* *num_of_bins*=5
+* *inplace*=True
+
+**How to use:**
+
+The output of this function will be readable for up to 50 features.
+
+**Output:**
+
+* bar-chart of the number of nans over features
+* plot of nans over row. It also plots the number of not-nans over the rows.
+* nans' correlation matrix
+
+<img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/nan%20analysis/nan%20bar.PNG" alt="nans over features" width="300"/> <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/nan%20analysis/nans%20in%20rows.PNG" alt="nans over rows" width="300"/> <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/nan%20analysis/nan%20correlation.PNG" alt="nans correlation" width="300"/>
+
 
 
 
