@@ -63,7 +63,7 @@ Be careful not to fill ID features, nor use them as predictors. You can specify 
 * *df* (pd.DataFrame) – The DataFrame to clean
 * *row_nan_threshold* (float) - The ratio threshold for nans in each row. Rows with more nans will be removed. **Default = 0.3**.
 * *col_nan_threshold* (float or dict) - The ratio threshold for nans in each columns. Columns with more nans than allowed will be removed. If dict was passed, the threshold for each column will be according to the specified value (1 for not specified features). **Default = 0.3**.
-* *feature_type* (dict or None) - A dictionary that specifies the tyoe of each feature (str/categorical/numeric). Every feature which was not sepecified in `feature_type` will be heuristically classified. **Default = None**
+* *feature_type* (dict or None) - A dictionary that specifies the type of each feature (str/categorical/numeric). Every feature which was not sepecified in `feature_type` will be heuristically classified. **Default = None**
 * *categorical_group_size* (int) - The average number of repetition of each value from which the feature will be classified as categorical. **Default = 10**.
 * *print_feature_type* (bool) - whether or not to print the feature_type dict. **Default = True**.
 * *method* (str) - What method to use for nan filling (median/best_predictor/minimum_impact). **Default = 'median'**.
