@@ -80,6 +80,22 @@ The `nan_cleaning` function can't fill features of type 'str'.
 **Output:**
 The function returns the cleaned DataFrame. If 'inplace' is True, the function will update the original instance.
 
+## Exploratory Data Analysis
+### corrplot()
+
+**Description:** 
+
+This function plots a correlation matrix which is more interpretable. 
+The credits for this function belongs to [Drazen Zaric](https://towardsdatascience.com/better-heatmaps-and-correlation-matrix-plots-in-python-41445d0f2bec)
+
+**Arguments:**
+* *df* (pd.DataFrame) – The DataFrame to plot
+
+**How to use:**
+* Send a DataFrame of numeric features
+
+**Output:**
+The function returns the cleaned DataFrame. If 'inplace' is True, the function will update the original instance.
 
 
 ***
