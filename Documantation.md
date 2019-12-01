@@ -139,5 +139,4 @@ This function plots the line of two numeric features.
 * *hue* (str) - Categorical feature to group the features by. **Default = None**.
 
 **Output:**
-The function plots a grid plot of two numeric features. If hue is None, the function will add the regression line of the features.
-<img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_numeric.PNG" alt="plot numeric" width="320"/> <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_numeric_with_hue.PNG" alt="plot numeric with hue" width="380"/>
+<img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_line_numeric_over_numeric.PNG" alt="plot line" width="350"/> <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_line_numeric_over_numeric_with_hue.PNG" alt="plot line with hue" width="350"/>
