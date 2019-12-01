@@ -112,4 +112,4 @@ This function plots a grid of all numeric features with heatmaps over the featur
 
 **Output:**
 The function plots a grid plot of all numeric features
-<img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_numeric.PNG" alt="plot numeric" width="330"/> <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_numeric_with_hue.PNG" alt="plot numeric with hue" width="380"/>
+<img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_numeric.PNG" alt="plot numeric" width="320"/> <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_numeric_with_hue.PNG" alt="plot numeric with hue" width="380"/>
