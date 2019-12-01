@@ -96,7 +96,7 @@ The credits for this function belongs to [Drazen Zaric](https://towardsdatascien
 
 **Output:**
 The function plot the correlation over the features.
-<img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/corrplot.PNG" alt="correlation plot" width="300"/>
+<img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/corrplot.PNG" alt="correlation plot" width="500"/>
 
 
 
