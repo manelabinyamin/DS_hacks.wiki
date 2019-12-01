@@ -57,6 +57,7 @@ The output of this function will be readable for up to 50 features.
 **Description:** 
 
 This function removes rows and columns with too many nans, and then fills the remaining nans according to the desired method.
+Be careful not to fill ID features, nor use them as predictors. You can specify ID features as 'str' to avoid filling and using them.
 
 **Arguments:**
 * *df* (pd.DataFrame) – The DataFrame to clean
@@ -85,7 +86,7 @@ The function returns the cleaned DataFrame. If 'inplace' is True, the function w
 
 **Description:** 
 
-This function plots a correlation matrix which is more interpretable. 
+This function plots a correlation matrix, which is more interpretable. 
 The credits for this function belongs to [Drazen Zaric](https://towardsdatascience.com/better-heatmaps-and-correlation-matrix-plots-in-python-41445d0f2bec)
 
 **Arguments:**
@@ -95,21 +96,19 @@ The credits for this function belongs to [Drazen Zaric](https://towardsdatascien
 * Send a DataFrame of numeric features
 
 **Output:**
-The function plot the correlation over the features.
+The function plots the correlation over the features.
 <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/corrplot.PNG" alt="correlation plot" width="500"/>
 
 
-
 ***
-***load_from_kaggle(comp_api)***
+### plot_numeric_features(df, hue=None)
 
 **Description:** 
+This function plots a grid of all numeric features with heatmaps over the features, scatter plot over the features and histograms.
 
 **Arguments:**
-* 
-*
-
-**How to use:**
-
+* *df* (pd.DataFrame) – The DataFrame to plot
+* *hue* (str) - Categorical feature to group all other features by. **Default = None**.
 
 **Output:**
+The function plots a grid plot
