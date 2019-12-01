@@ -95,7 +95,9 @@ The credits for this function belongs to [Drazen Zaric](https://towardsdatascien
 * Send a DataFrame of numeric features
 
 **Output:**
-The function returns the cleaned DataFrame. If 'inplace' is True, the function will update the original instance.
+The function plot the correlation over the features.
+<img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/corrplot.PNG" alt="correlation plot" width="300"/>
+
 
 
 ***
