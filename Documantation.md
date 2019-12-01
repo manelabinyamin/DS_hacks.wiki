@@ -1,5 +1,5 @@
 # Table of Content
-* Data loading
+* Kaggle with notebooks
 * Data cleaning
 > * Nans visualization
 > * Nans cleaning
@@ -14,8 +14,8 @@
 
 ***
 
-## Data loading
-### load_from_kaggle()
+## Kaggle with notebooks
+### load_kaggle_data()
 **Description:** This function downloads the datasets straight to your colab notebook using kaggle's API.
 
 **Arguments:**
@@ -27,6 +27,21 @@ Before using this function, you first need to have an API token. The API token c
 **Output:**
 
 The function will download the data to the notebook's memory. To read it use pandas' function `pd.read_csv(file_name.csv)`.
+***
+### submit_prediction()
+**Description:** This function submits the prediction .cvs file to kaggle using kaggle's API.
+
+**Arguments:**
+* *comp_submission_api* (str) – The API of the submission. To get it, copy the API from the 'Submit Prediction' page.
+
+**How to use:**
+Before using this function, you first need to have an API token. The API token can be downloaded from your Kaggle account. Save the file as `Kaggle.json` to your computer. The argument `comp_submission_api` is a string contains the file name name and the submission's message.
+The function may raise an error in the first run after resetting the runtime. If it happens, try to run it again.
+
+**Output:**
+
+The function will submit your prediction to kaggle's website.
+
 
 ***
 ## Data cleaning
