@@ -111,4 +111,5 @@ This function plots a grid of all numeric features with heatmaps over the featur
 * *hue* (str) - Categorical feature to group all other features by. **Default = None**.
 
 **Output:**
-The function plots a grid plot
+The function plots a grid plot of all numeric features
+<img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_numeric.PNG" alt="plot numeric" width="350"/> <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_numeric_with_hue.PNG" alt="plot numeric with hue" width="350"/>
