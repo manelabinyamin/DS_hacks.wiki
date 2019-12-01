@@ -97,11 +97,12 @@ The credits for this function belongs to [Drazen Zaric](https://towardsdatascien
 
 **Output:**
 The function plots the correlation over the features.
+
 <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/corrplot.PNG" alt="correlation plot" width="500"/>
 
 
 ***
-### plot_numeric_features(df, hue=None)
+### plot_numeric_features()
 
 **Description:** 
 This function plots a grid of all numeric features with heatmaps over the features, scatter plot over the features and histograms.
@@ -112,17 +113,74 @@ This function plots a grid of all numeric features with heatmaps over the featur
 
 **Output:**
 The function plots a grid plot of all numeric features
+
 <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_numeric.PNG" alt="plot numeric" width="320"/> <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_numeric_with_hue.PNG" alt="plot numeric with hue" width="380"/>
 
 ***
-### plot_line_numeric_over_numeric(df, hue=None)
+### plot_line_numeric_over_numeric()
 
 **Description:** 
 This function plots the line of two numeric features.
 
 **Arguments:**
+* *x* (str) - First numreric feature
+* *y* (str) - Seconde numreric feature
 * *df* (pd.DataFrame) – The DataFrame to plot
 * *hue* (str) - Categorical feature to group the features by. **Default = None**.
 
 **Output:**
+This function plots line-plot of two numeric features
+
 <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_line_numeric_over_numeric.PNG" alt="plot line" width="300"/> <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_line_numeric_over_numeric_with_hue.PNG" alt="plot line with hue" width="300"/>
+
+***
+### plot_trend_numeric_over_numeric()
+
+**Description:** 
+This function plots the trend between two numeric features. The function also estimates the regression line with the polynomial regression of the desired order.
+
+**Arguments:**
+* *x* (str) - First numreric feature
+* *y* (str) - Seconde numreric feature
+* *df* (pd.DataFrame) – The DataFrame to plot
+* *hue* (str) - Categorical feature to group the features by. **Default = None**.
+* *order* (int) - The polynom-order of the regression line. **Default = 1**.
+
+**Output:**
+This function plots a trend-plot of two numeric features. The regression is calculated for the desired order. 
+
+<img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_trend_numeric_over_numeric.PNG" alt="trend line" width="300"/> <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_trend_numeric_over_numeric_with_hue.PNG" alt="plot line with hue" width="300"/>
+
+***
+### plot_numeric_over_categorical()
+
+**Description:** 
+This function plots the relation between numeric and categorical features. The function plots the distribution of the numeric feature, hue by the categorical, the bar plot of the numeric values grouped by the categorical and a pie plot of the categorical feature.
+
+**Arguments:**
+* *num* (str) - The numreric feature
+* *cat* (str) - The categorical feature
+* *df* (pd.DataFrame) – The DataFrame to plot
+
+**Output:**
+Three plots describing the relation between the numeric and categorical features. 
+
+<img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/plot_numeric_over_categorical.PNG" alt="numeric over categorical" width="750"/>
+
+***
+### plot_categorical_over_categorical()
+
+**Description:** 
+This function plots the correlation between two categorical features as the number of repetitions of all possible pairs of values.
+
+**Arguments:**
+* *cat1* (str) - The first categorical feature
+* *cat2* (str) - The second categorical feature
+* *df* (pd.DataFrame) – The DataFrame to plot
+
+**Output:**
+The correlation of two categorical features. 
+
+<img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/categorical_over_categorical.PNG" alt="categoricals correlation" width="450"/>
+
+
