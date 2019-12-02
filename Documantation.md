@@ -4,7 +4,7 @@
 > * [load_kaggle_data](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#load_kaggle_data)
 > * [submit_prediction](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#submit_prediction)
 * Data cleaning
-> * [nan_analysis](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#nan_analysis)
+> * [nan_analysis](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/nan_analysis)
 > * [nan_cleaning](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#nan_cleaning)
 * Exploratory Data Analysis
 > * [corrplot](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#corrplot)
