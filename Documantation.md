@@ -1,16 +1,18 @@
 # Documantation
 ## Table of Content
 * Kaggle with notebooks
-> * load_kaggle_data
-> * submit_prediction
+> * [load_kaggle_data](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#load_kaggle_data)
+> * [submit_prediction](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#submit_prediction)
 * Data cleaning
-> * Nans visualization
-> * Nans cleaning
+> * [nan_analysis](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#nan_analysis)
+> * [nan_cleaning](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#nan_cleaning)
 * Exploratory Data Analysis
-> * Correlation matrix
-> * Plots numeric features
-> * Plots of numeric and categorical features
-> * Plots of categorical features
+> * [corrplot](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#corrplot)
+> * [plot_numeric_features](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#plot_numeric_features)
+> * [plot_line_numeric_over_numeric](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#plot_line_numeric_over_numeric)
+> * [plot_trend_numeric_over_numeric](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#plot_trend_numeric_over_numeric)
+> * [plot_numeric_over_categorical](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#plot_numeric_over_categorical)
+> * [plot_categorical_over_categorical](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#plot_categorical_over_categorical)
 * Feature engineering
 
 ## Functions
