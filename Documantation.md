@@ -1,7 +1,7 @@
 # Documantation
 ## Table of Content
 * Kaggle with notebooks
-> * [load_kaggle_data](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#load_kaggle_data)
+> * [load_kaggle_data](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation#load_kaggle_data)
 > * [submit_prediction](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#submit_prediction)
 * Data cleaning
 > * [nan_analysis](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/nan_analysis)
