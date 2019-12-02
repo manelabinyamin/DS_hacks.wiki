@@ -1,5 +1,8 @@
-# Table of Content
+# Documantation
+## Table of Content
 * Kaggle with notebooks
+> * load_kaggle_data
+> * submit_prediction
 * Data cleaning
 > * Nans visualization
 > * Nans cleaning
@@ -10,7 +13,7 @@
 > * Plots of categorical features
 * Feature engineering
 
-# Functions
+## Functions
 
 ***
 
@@ -197,5 +200,3 @@ This function plots the correlation between two categorical features as the numb
 The correlation of two categorical features. 
 
 <img src="https://github.com/manelabinyamin/DS_hacks/blob/master/images/EDA/categorical_over_categorical.PNG" alt="categoricals correlation" width="450"/>
-
-
