@@ -2,17 +2,17 @@
 ## Table of Content
 * Kaggle with notebooks
 > * [load_kaggle_data](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation#load_kaggle_data)
-> * [submit_prediction](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#submit_prediction)
+> * [submit_prediction](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation#submit_prediction)
 * Data cleaning
-> * [nan_analysis](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/nan_analysis)
-> * [nan_cleaning](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#nan_cleaning)
+> * [nan_analysis](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation#nan_analysis)
+> * [nan_cleaning](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation#nan_cleaning)
 * Exploratory Data Analysis
-> * [corrplot](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#corrplot)
-> * [plot_numeric_features](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#plot_numeric_features)
-> * [plot_line_numeric_over_numeric](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#plot_line_numeric_over_numeric)
-> * [plot_trend_numeric_over_numeric](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#plot_trend_numeric_over_numeric)
-> * [plot_numeric_over_categorical](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#plot_numeric_over_categorical)
-> * [plot_categorical_over_categorical](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation/_edit#plot_categorical_over_categorical)
+> * [corrplot](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation#corrplot)
+> * [plot_numeric_features](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation#plot_numeric_features)
+> * [plot_line_numeric_over_numeric](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation#plot_line_numeric_over_numeric)
+> * [plot_trend_numeric_over_numeric](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation#plot_trend_numeric_over_numeric)
+> * [plot_numeric_over_categorical](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation#plot_numeric_over_categorical)
+> * [plot_categorical_over_categorical](https://github.com/manelabinyamin/DS_hacks/wiki/Documantation#plot_categorical_over_categorical)
 * Feature engineering
 
 ## Functions
